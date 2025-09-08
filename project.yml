@@ -1,0 +1,35 @@
+name: PhotoBoothApp
+options:
+  minimumXcodeGenVersion: 2.37.0
+  deploymentTarget:
+    macOS: "13.0"
+settings:
+  base:
+    PRODUCT_BUNDLE_IDENTIFIER: com.mkkim.PhotoBoothApp
+    DEVELOPMENT_TEAM: ""
+    CODE_SIGN_STYLE: Automatic
+    CURRENT_PROJECT_VERSION: 1
+    MARKETING_VERSION: 0.1.0
+packages: {}
+targets:
+  PhotoBoothApp:
+    type: application
+    platform: macOS
+    deploymentTarget: "13.0"
+    sources:
+      - path: Sources/PhotoBoothApp
+    resources:
+      - path: Resources
+    settings:
+      base:
+        INFOPLIST_FILE: Resources/Info.plist
+        SWIFT_VERSION: 5.9
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        CODE_SIGN_ENTITLEMENTS: Resources/PhotoBoothApp.entitlements
+    postCompileScripts: []
+    postbuildScripts: []
+    scheme:
+      testTargets: []
+      gatherCoverageData: false
+      parallelizeBuild: true
+      buildImplicitDependencies: true
