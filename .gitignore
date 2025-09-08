@@ -1,0 +1,45 @@
+# macOS
+.DS_Store
+
+# Xcode build artifacts
+build/
+DerivedData/
+*.xcarchive
+*.xcresult
+
+# Xcode user data (keep shared schemes)
+*.xcuserstate
+*.xcodeproj/xcuserdata/
+*.xcodeproj/project.xcworkspace/xcuserdata/
+*.xcworkspace/xcuserdata/
+
+# Swift Package Manager
+.swiftpm/
+.build/
+
+# XcodeGen: treat generated projects as derived
+*.xcodeproj/
+*.xcworkspace/
+
+# Archives and symbols
+*.dSYM
+*.dSYM.zip
+
+# Optional: third-party managers (not used, safe to ignore if present)
+Pods/
+Carthage/
+Carthage/Build/
+Cartfile.resolved
+
+# Fastlane outputs (if used)
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots/
+fastlane/test_output/
+
+# Editors/IDEs
+.vscode/
+.idea/
+
+
+
